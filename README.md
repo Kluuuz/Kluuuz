@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D58CFF&center=true&vCenter=true&width=640&lines=%3E+aspiring+SOC+analyst+%2F%2F+offensive+security;%3E+CTF+player+%C2%B7+Hack4Gov+2026+NIR+champion;%3E+web+dev+%E2%86%92+now+breaking+what+I+build;%3E+break+it.+understand+it.+defend+it." alt="intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D58CFF&center=true&vCenter=true&width=640&lines=%3E+SOC+Analyst+%2F%2F+offensive+security;%3E+CTF+player+%C2%B7+Hack4Gov+2026+NIR+champion;%3E+web+dev+%E2%86%92+now+breaking+what+I+build;%3E+break+it.+understand+it.+defend+it." alt="intro" />
 </p>
 
 <p align="center">
@@ -21,11 +21,21 @@
 kluuuzy@nowhere:~$ whoami --verbose
 name    : Earl Ledesma
 handle  : Kluuuzy
-role    : aspiring cybersecurity professional · CTF player · web developer
-aim     : SOC analyst · offensive security
+role    : SOC Analyst · CTF player · Developer
+aim     : defensive security · offensive security
 study   : BS Information Technology — University of St. La Salle
-work    : cybersecurity intern @ Cryptonic Area
-org     : UI/UX officer @ Google Developer Groups on Campus – USLS
+work    : L1 SOC Analyst
+org     : Redacted
+```
+
+## `~/experience`
+
+```console
+kluuuzy@nowhere:~$ cat experience.log
+Nov 2026 – Present    SOC Analyst
+Sep 2026 – Nov 2026   SOC Analyst Internship
+Jul 2026 – Aug 2026   Cybersecurity Intern
+Aug 2025 – Apr 2026   UI/UX Officer
 ```
 
 ## `~/loot`
@@ -33,6 +43,7 @@ org     : UI/UX officer @ Google Developer Groups on Campus – USLS
 ```console
 kluuuzy@nowhere:~$ cat trophies.log
 [🏆] Hack4Gov 2026 .............................. NIR Regional Champion
+[🎯] Hack4Gov 2026 Finals ....................... 9th out of 22
 [🥈] QCSP CTF (QCS × ISC2) ...................... 1st Runner-Up
 [🔥] TryHackMe .................................. 90-day streak completed
 ```
@@ -50,7 +61,7 @@ kluuuzy@nowhere:~$ tree ~/focus
 ├── defensive/
 │   ├── siem-monitoring
 │   ├── security-log-analysis
-│   ├── endpoint-monitoring
+│   ├── endpoint-security-monitoring
 │   └── linux-hardening
 └── network/
     ├── network-analysis
@@ -64,12 +75,12 @@ kluuuzy@nowhere:~$ tree ~/focus
 
 | module | loaded |
 |:--|:--|
-| `security` | <img src="https://img.shields.io/badge/Wazuh-2D0B4E?style=flat-square" alt="Wazuh" /> <img src="https://img.shields.io/badge/Sysmon-2D0B4E?style=flat-square" alt="Sysmon" /> <img src="https://img.shields.io/badge/UFW-2D0B4E?style=flat-square" alt="UFW" /> <img src="https://img.shields.io/badge/Fail2Ban-2D0B4E?style=flat-square" alt="Fail2Ban" /> |
+| `security` | <img src="https://img.shields.io/badge/Wazuh-2D0B4E?style=flat-square" alt="Wazuh" /> <img src="https://img.shields.io/badge/Sysmon-2D0B4E?style=flat-square" alt="Sysmon" /> <img src="https://img.shields.io/badge/UFW-2D0B4E?style=flat-square" alt="UFW" /> <img src="https://img.shields.io/badge/Fail2Ban-2D0B4E?style=flat-square" alt="Fail2Ban" /> <img src="https://img.shields.io/badge/ESET-2D0B4E?style=flat-square" alt="ESET" /> <img src="https://img.shields.io/badge/Stellar_Cyber-2D0B4E?style=flat-square" alt="Stellar Cyber" /> |
 | `systems` | <img src="https://img.shields.io/badge/Linux-2D0B4E?style=flat-square&logo=linux&logoColor=E0AAFF" alt="Linux" /> <img src="https://img.shields.io/badge/Windows-2D0B4E?style=flat-square&logo=windows&logoColor=E0AAFF" alt="Windows" /> |
 | `network` | <img src="https://img.shields.io/badge/TCP%2FIP-2D0B4E?style=flat-square" alt="TCP/IP" /> <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-2D0B4E?style=flat-square&logo=cisco&logoColor=E0AAFF" alt="Cisco Packet Tracer" /> <img src="https://img.shields.io/badge/Routing_%26_Switching-2D0B4E?style=flat-square" alt="Routing & Switching" /> |
 | `languages` | <img src="https://img.shields.io/badge/Python-2D0B4E?style=flat-square&logo=python&logoColor=E0AAFF" alt="Python" /> <img src="https://img.shields.io/badge/PHP-2D0B4E?style=flat-square&logo=php&logoColor=E0AAFF" alt="PHP" /> <img src="https://img.shields.io/badge/JavaScript-2D0B4E?style=flat-square&logo=javascript&logoColor=E0AAFF" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-2D0B4E?style=flat-square&logo=openjdk&logoColor=E0AAFF" alt="Java" /> <img src="https://img.shields.io/badge/Dart-2D0B4E?style=flat-square&logo=dart&logoColor=E0AAFF" alt="Dart" /> <img src="https://img.shields.io/badge/HTML5-2D0B4E?style=flat-square&logo=html5&logoColor=E0AAFF" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS-2D0B4E?style=flat-square&logo=css&logoColor=E0AAFF" alt="CSS" /> <img src="https://img.shields.io/badge/SQL-2D0B4E?style=flat-square" alt="SQL" /> |
 | `build` | <img src="https://img.shields.io/badge/Flutter-2D0B4E?style=flat-square&logo=flutter&logoColor=E0AAFF" alt="Flutter" /> <img src="https://img.shields.io/badge/MySQL-2D0B4E?style=flat-square&logo=mysql&logoColor=E0AAFF" alt="MySQL" /> <img src="https://img.shields.io/badge/Firebase-2D0B4E?style=flat-square&logo=firebase&logoColor=E0AAFF" alt="Firebase" /> <img src="https://img.shields.io/badge/XAMPP-2D0B4E?style=flat-square&logo=xampp&logoColor=E0AAFF" alt="XAMPP" /> <img src="https://img.shields.io/badge/Git-2D0B4E?style=flat-square&logo=git&logoColor=E0AAFF" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-2D0B4E?style=flat-square&logo=github&logoColor=E0AAFF" alt="GitHub" /> |
-| `ai` | <img src="https://img.shields.io/badge/OpenClaw-2D0B4E?style=flat-square" alt="OpenClaw" /> <img src="https://img.shields.io/badge/Ollama-2D0B4E?style=flat-square&logo=ollama&logoColor=E0AAFF" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_Code-2D0B4E?style=flat-square&logo=claudecode&logoColor=E0AAFF" alt="Claude Code" /> <img src="https://img.shields.io/badge/Hermes-2D0B4E?style=flat-square" alt="Hermes" /> |
+| `ai` | <img src="https://img.shields.io/badge/OpenClaw-2D0B4E?style=flat-square" alt="OpenClaw" /> <img src="https://img.shields.io/badge/Ollama-2D0B4E?style=flat-square&logo=ollama&logoColor=E0AAFF" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_Code-2D0B4E?style=flat-square&logo=claudecode&logoColor=E0AAFF" alt="Claude Code" /> <img src="https://img.shields.io/badge/Hermes-2D0B4E?style=flat-square" alt="Hermes" /> <img src="https://img.shields.io/badge/Codex-2D0B4E?style=flat-square" alt="Codex" /> <img src="https://img.shields.io/badge/Antigravity-2D0B4E?style=flat-square" alt="Antigravity" /> |
 | `design` | <img src="https://img.shields.io/badge/Figma-2D0B4E?style=flat-square&logo=figma&logoColor=E0AAFF" alt="Figma" /> <img src="https://img.shields.io/badge/UI%2FUX_Design-2D0B4E?style=flat-square" alt="UI/UX Design" /> <img src="https://img.shields.io/badge/Wireframing-2D0B4E?style=flat-square" alt="Wireframing" /> <img src="https://img.shields.io/badge/Prototyping-2D0B4E?style=flat-square" alt="Prototyping" /> |
 
 ## `~/projects`
