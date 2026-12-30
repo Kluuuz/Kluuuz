@@ -21,7 +21,7 @@
 kluuuzy@nowhere:~$ whoami --verbose
 name    : Earl Ledesma
 handle  : Kluuuzy
-role    : SOC Analyst · CTF player · Developer
+role    : SOC Analyst · CTF player · Web/Mobile Developer
 aim     : defensive security · offensive security
 study   : BS Information Technology — University of St. La Salle
 work    : L1 SOC Analyst
